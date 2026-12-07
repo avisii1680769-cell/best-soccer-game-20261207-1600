@@ -1,0 +1,9 @@
+{
+  "name": "rooftop-strikers",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node serve.ts",
+    "build": "node main.ts"
+  }
+}

@@ -1,0 +1,7 @@
+Original prompt: Build Rooftop Strikers, an original offline Canvas soccer game with 120-second matches, 5-a-side teams, AI, passing, stamina, raised shots, sound, three real browser screenshots and deterministic make.fun packaging. Do not publish.
+
+Design: fixed full-pitch rooftop view, amber/teal kits, dusk skyline, legible scoreboard, procedural Canvas art and WebAudio. Implementation and real browser verification in this session.
+
+Follow-up revision: inspected all existing modules, brief and kit. Chromium baseline showed immediate kickoff pass missed its receiver because formation cooldown blocked pickup. Corrected receiver readiness, continuous press contact, dribble goal crossing, inactive-player stamina recovery, mouse-button aim and stale pause inputs. Physics now uses 120 Hz substeps, with manual-time stepping isolated from RAF for reproducible browser tests. Local port 8765 and Chromium require execution outside the socket-restricted sandbox. Skill client scripts are absent; using repository Python Playwright tests.
+
+Follow-up verified: 35 real Chromium checks pass, including a natural keyboard/mouse passing move that scores without manipulating match objects. Screenshots at 1200x800 opened and inspected. Output determinism diff is empty, all 16 files byte-identical. Offline kit check with original + follow-up logs passes authorship (97.5%), revision and priced usage; only missing bundle run record remains for parent. See BUILD-REPORT.md. No gameplay TODO remains. Do not publish automatically.
