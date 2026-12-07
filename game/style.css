@@ -1,0 +1,4 @@
+* { box-sizing: border-box; }
+html, body { margin: 0; width: 100%; height: 100%; overflow: hidden; background: #091724; }
+body { display: grid; place-items: center; }
+canvas { width: min(100vw,150vh); height: min(100vh,66.6667vw); display: block; outline: none; }
